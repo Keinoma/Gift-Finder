@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gift Finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1 id="title"></h1>
+    <button id="lang-toggle">EN</button>
+  </header>
+
+  <main>
+    <!-- Écran 1 : une idée de cadeau à noter -->
+    <section id="screen-idea">
+      <p id="intro"></p>
+      <article class="card">
+        <div id="idea-visual" class="visual"></div>
+        <h2 id="idea-name"></h2>
+        <p id="idea-description"></p>
+        <p id="idea-meta" class="meta"></p>
+      </article>
+      <div class="buttons">
+        <button data-answer="no"></button>
+        <button data-answer="undecided"></button>
+        <button data-answer="yes"></button>
+      </div>
+      <p id="progress"></p>
+    </section>
+
+    <!-- Écran 2 : résultats -->
+    <section id="screen-results" hidden>
+      <h2 id="results-title"></h2>
+      <ul id="results-list"></ul>
+      <button id="restart"></button>
+    </section>
+  </main>
+
+  <!-- Ordre important : données, puis modules, puis l'interface -->
+  <script src="data.js"></script>
+  <script src="results.js"></script>
+  <script src="decision.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

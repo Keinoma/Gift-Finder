@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gift Finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1 id="title"></h1>
+    <button id="lang-toggle">EN</button>
+  </header>
+
+  <main>
+    <!-- Écran 1 : une idée de cadeau à noter -->
+    <section id="screen-idea">
+      <p id="intro"></p>
+      <p id="phase" class="phase"></p>
+      <article class="card" id="card">
+        <div id="idea-visual" class="visual"></div>
+        <h2 id="idea-name"></h2>
+        <p id="idea-description"></p>
+        <p id="idea-meta" class="meta"></p>
+      </article>
+      <div class="buttons">
+        <button data-answer="no" class="no"></button>
+        <button data-answer="undecided"></button>
+        <button data-answer="yes" class="yes"></button>
+      </div>
+      <div class="progress-track"><div id="progress-bar"></div></div>
+      <p id="progress"></p>
+      <p id="hint" class="hint"></p>
+    </section>
+
+    <!-- Écran 2 : résultats -->
+    <section id="screen-results" hidden>
+      <h2 id="results-title"></h2>
+      <div class="filters">
+        <label><span id="label-type"></span> <select id="filter-type"></select></label>
+        <label><span id="label-budget"></span> <select id="filter-budget"></select></label>
+        <label><span id="label-delivery"></span> <select id="filter-delivery"></select></label>
+      </div>
+      <p id="results-notice" class="notice" hidden></p>
+      <ul id="results-list"></ul>
+      <div id="liked-block" hidden>
+        <h3 id="liked-title"></h3>
+        <ul id="liked-list" class="compact"></ul>
+      </div>
+      <div class="results-actions">
+        <button id="continue" hidden></button>
+        <button id="restart"></button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Bouton latéral : voir les résultats avec les réponses déjà données -->
+  <aside id="reveal" hidden>
+    <span id="remaining"></span>
+    <button id="reveal-btn"></button>
+    <small id="reveal-sub"></small>
+  </aside>
+
+  <!-- Ordre important : tags, données, puis modules, puis l'interface -->
+  <script src="tags.js"></script>
+  <script src="data.js"></script>
+  <script src="results.js"></script>
+  <script src="decision.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

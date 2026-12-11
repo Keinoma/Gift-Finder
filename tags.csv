@@ -1,0 +1,188 @@
+﻿id,parent_id,level,group,label_fr,label_en
+sport,,1,interets,Sport,Sports
+outdoor,sport,2,interets,Plein air,Outdoor
+randonnee,outdoor,3,interets,Randonnée,Hiking
+camping,outdoor,3,interets,Camping,Camping
+velo,outdoor,3,interets,Vélo,Cycling
+escalade,outdoor,3,interets,Escalade,Climbing
+course_a_pied,outdoor,3,interets,Course à pied,Running
+peche,outdoor,3,interets,Pêche,Fishing
+sports_eau,sport,2,interets,Sports nautiques,Water sports
+natation,sports_eau,3,interets,Natation,Swimming
+surf_paddle,sports_eau,3,interets,Surf et paddle,Surf and paddleboarding
+plongee,sports_eau,3,interets,Plongée,Diving
+voile,sports_eau,3,interets,Voile,Sailing
+sports_hiver,sport,2,interets,Sports d'hiver,Winter sports
+ski,sports_hiver,3,interets,Ski,Skiing
+snowboard,sports_hiver,3,interets,Snowboard,Snowboarding
+fitness,sport,2,interets,Fitness et musculation,Fitness and weight training
+yoga_pilates,fitness,3,interets,Yoga et pilates,Yoga and pilates
+sports_raquette,sport,2,interets,Sports de raquette,Racket sports
+tennis,sports_raquette,3,interets,Tennis,Tennis
+padel_badminton,sports_raquette,3,interets,Padel et badminton,Padel and badminton
+sports_equipe,sport,2,interets,Sports collectifs,Team sports
+football,sports_equipe,3,interets,Football,Football
+basket,sports_equipe,3,interets,Basketball,Basketball
+golf,sport,2,interets,Golf,Golf
+sports_combat,sport,2,interets,Sports de combat,Combat sports
+supporter,sport,2,interets,Supporter sportif,Sports fan
+cuisine,,1,interets,Cuisine et gastronomie,Food and cooking
+cuisiner,cuisine,2,interets,Cuisiner,Cooking
+patisserie,cuisiner,3,interets,Pâtisserie,Baking
+barbecue,cuisiner,3,interets,Barbecue,Barbecue
+cuisine_monde,cuisiner,3,interets,Cuisines du monde,World cuisines
+gourmandises,cuisine,2,interets,Gourmandises,Treats
+chocolat,gourmandises,3,interets,Chocolat,Chocolate
+epicerie_fine,gourmandises,3,interets,Épicerie fine,Gourmet groceries
+fromage_charcuterie,gourmandises,3,interets,Fromages et charcuterie,Cheese and charcuterie
+boissons,cuisine,2,interets,Boissons,Drinks
+cafe,boissons,3,interets,Café,Coffee
+the,boissons,3,interets,Thé et infusions,Tea and infusions
+vin,boissons,3,interets,Vin,Wine
+biere,boissons,3,interets,Bière,Beer
+cocktails,boissons,3,interets,Cocktails et spiritueux,Cocktails and spirits
+restaurant,cuisine,2,interets,Sorties au restaurant,Dining out
+culture,,1,interets,Culture et lecture,Culture and reading
+lecture,culture,2,interets,Lecture,Reading
+romans,lecture,3,interets,Romans,Novels
+polar,lecture,3,interets,Polars et thrillers,Crime and thrillers
+sf_fantasy,lecture,3,interets,Science-fiction et fantasy,Sci-fi and fantasy
+bd_manga,lecture,3,interets,BD et mangas,Comics and manga
+livres_pratiques,lecture,3,interets,Livres pratiques et documentaires,Non-fiction and how-to books
+cinema_series,culture,2,interets,Cinéma et séries,Movies and series
+musique,culture,2,interets,Musique,Music
+ecoute_musique,musique,3,interets,Écoute et vinyles,Listening and vinyl
+instrument,musique,3,interets,Jouer d'un instrument,Playing an instrument
+concerts,musique,3,interets,Concerts et festivals,Concerts and festivals
+arts,culture,2,interets,Arts,Arts
+dessin_peinture,arts,3,interets,Dessin et peinture,Drawing and painting
+photographie,arts,3,interets,Photographie,Photography
+musees,arts,3,interets,Musées et expositions,Museums and exhibitions
+spectacles,culture,2,interets,Théâtre et spectacles,Theatre and shows
+histoire_sciences,culture,2,interets,Histoire et sciences,History and science
+histoire,histoire_sciences,3,interets,Histoire,History
+astronomie,histoire_sciences,3,interets,Astronomie,Astronomy
+sciences,histoire_sciences,3,interets,Sciences,Science
+loisirs_creatifs,,1,interets,Loisirs créatifs,Creative hobbies
+bricolage,loisirs_creatifs,2,interets,Bricolage,DIY
+couture_tricot,loisirs_creatifs,2,interets,Couture et tricot,Sewing and knitting
+poterie_artisanat,loisirs_creatifs,2,interets,Poterie et artisanat,Pottery and crafts
+ecriture,loisirs_creatifs,2,interets,Écriture et journaling,Writing and journaling
+modelisme,loisirs_creatifs,2,interets,Modélisme et maquettes,Model building
+jeux,,1,interets,Jeux,Games
+jeux_societe,jeux,2,interets,Jeux de société,Board games
+jeux_video,jeux,2,interets,Jeux vidéo,Video games
+puzzle,jeux,2,interets,Puzzles,Puzzles
+escape_game,jeux,2,interets,Escape games et énigmes,Escape games and riddles
+maison,,1,interets,Maison et jardin,Home and garden
+deco,maison,2,interets,Décoration,Decor
+jardinage,maison,2,interets,Jardinage,Gardening
+plantes,jardinage,3,interets,Plantes d'intérieur,Houseplants
+potager,jardinage,3,interets,Potager et aromatiques,Vegetable garden and herbs
+equipement_cuisine,maison,2,interets,Équipement de cuisine,Kitchen equipment
+linge_maison,maison,2,interets,Linge de maison et cocooning,Home textiles and cocooning
+bougies_parfums,maison,2,interets,Bougies et parfums d'intérieur,Candles and home fragrance
+bien_etre,,1,interets,Bien-être et beauté,Wellness and beauty
+detente,bien_etre,2,interets,Détente,Relaxation
+spa_massage,detente,3,interets,Spa et massages,Spa and massage
+meditation,detente,3,interets,Méditation et pleine conscience,Meditation and mindfulness
+sommeil,detente,3,interets,Sommeil,Sleep
+soins_beaute,bien_etre,2,interets,Soins et cosmétiques,Skincare and cosmetics
+parfum,bien_etre,2,interets,Parfums,Perfume
+maquillage,bien_etre,2,interets,Maquillage,Makeup
+mode,,1,interets,Mode et accessoires,Fashion and accessories
+vetements,mode,2,interets,Vêtements,Clothing
+chaussures,mode,2,interets,Chaussures,Shoes
+bijoux,mode,2,interets,Bijoux,Jewellery
+montres,mode,2,interets,Montres,Watches
+sacs,mode,2,interets,Sacs et maroquinerie,Bags and leather goods
+accessoires_hiver,mode,2,interets,"Écharpes, gants et bonnets","Scarves, gloves and hats"
+tech,,1,interets,Technologie,Technology
+audio,tech,2,interets,Audio,Audio
+casques,audio,3,interets,Casques et écouteurs,Headphones and earbuds
+enceintes,audio,3,interets,Enceintes,Speakers
+gadgets,tech,2,interets,Gadgets,Gadgets
+maison_connectee,tech,2,interets,Maison connectée,Smart home
+photo_video,tech,2,interets,Photo et vidéo,Photo and video
+drones_cameras,photo_video,3,interets,Drones et caméras d'action,Drones and action cameras
+informatique,tech,2,interets,Informatique et accessoires,Computing and accessories
+liseuses_tablettes,tech,2,interets,Liseuses et tablettes,E-readers and tablets
+objets_connectes,tech,2,interets,Montres et bracelets connectés,Smartwatches and trackers
+voyage,,1,interets,Voyage et aventure,Travel and adventure
+weekend,voyage,2,interets,Week-ends et escapades,Weekend getaways
+road_trip,voyage,2,interets,Road trips,Road trips
+voyage_lointain,voyage,2,interets,Grands voyages,Long-distance travel
+accessoires_voyage,voyage,2,interets,Accessoires de voyage,Travel gear
+sensations,voyage,2,interets,Sensations fortes,Thrills
+animaux,,1,interets,Animaux,Pets
+chiens,animaux,2,interets,Chiens,Dogs
+chats,animaux,2,interets,Chats,Cats
+autres_animaux,animaux,2,interets,Autres animaux,Other pets
+enfance,,1,interets,Enfance et jouets,Kids and toys
+jouets_construction,enfance,2,interets,Jeux de construction,Building toys
+jouets_educatifs,enfance,2,interets,Jouets éducatifs,Educational toys
+jouets_imaginaire,enfance,2,interets,"Poupées, peluches et jeux d'imitation","Dolls, plush and pretend play"
+jeux_exterieur_enfants,enfance,2,interets,Jeux d'extérieur pour enfants,Outdoor play for kids
+livres_enfants,enfance,2,interets,Livres pour enfants,Children's books
+puericulture,enfance,2,interets,Puériculture,Baby gear
+apprentissage,,1,interets,Apprentissage et développement,Learning and growth
+langues,apprentissage,2,interets,Langues,Languages
+cours_en_ligne,apprentissage,2,interets,Cours en ligne et ateliers,Online courses and workshops
+developpement_perso,apprentissage,2,interets,Développement personnel,Personal development
+bureau,apprentissage,2,interets,Bureau et organisation,Office and organisation
+geek,,1,interets,Culture geek et pop,Geek and pop culture
+figurines,geek,2,interets,Figurines et objets de collection,Figurines and collectibles
+jeux_role_cartes,geek,2,interets,Jeux de rôle et jeux de cartes,Role-playing and card games
+univers_fiction,geek,2,interets,"Univers de fiction (films, séries, sagas)","Fictional universes (films, series, sagas)"
+auto_moto,,1,interets,Auto et moto,Cars and motorbikes
+auto,auto_moto,2,interets,Automobile,Cars
+moto,auto_moto,2,interets,Moto,Motorbikes
+nature,,1,interets,Nature et écologie,Nature and ecology
+zero_dechet,nature,2,interets,Zéro déchet et durable,Zero waste and sustainable
+observation_nature,nature,2,interets,Observation de la nature,Nature watching
+age,,1,destinataire,Âge du destinataire,Recipient's age
+age_bebe,age,2,destinataire,Bébé (0-2 ans),Baby (0-2)
+age_enfant,age,2,destinataire,Enfant (3-9 ans),Child (3-9)
+age_ado,age,2,destinataire,Adolescent (10-17 ans),Teenager (10-17)
+age_jeune_adulte,age,2,destinataire,Jeune adulte (18-30 ans),Young adult (18-30)
+age_adulte,age,2,destinataire,Adulte (31-55 ans),Adult (31-55)
+age_senior,age,2,destinataire,Senior (56 ans et plus),Senior (56+)
+relation,,1,destinataire,Relation avec le destinataire,Relationship to the recipient
+rel_partenaire,relation,2,destinataire,Partenaire,Partner
+rel_parent,relation,2,destinataire,Parent,Parent
+rel_grand_parent,relation,2,destinataire,Grand-parent,Grandparent
+rel_enfant,relation,2,destinataire,Enfant,Child
+rel_frere_soeur,relation,2,destinataire,Frère ou sœur,Sibling
+rel_ami,relation,2,destinataire,Ami(e),Friend
+rel_collegue,relation,2,destinataire,Collègue,Colleague
+rel_hote,relation,2,destinataire,Hôte ou invité,Host or guest
+occasion,,1,occasion,Occasion,Occasion
+occ_noel,occasion,2,occasion,Noël,Christmas
+occ_anniversaire,occasion,2,occasion,Anniversaire,Birthday
+occ_saint_valentin,occasion,2,occasion,Saint-Valentin,Valentine's Day
+occ_fete_meres,occasion,2,occasion,Fête des mères,Mother's Day
+occ_fete_peres,occasion,2,occasion,Fête des pères,Father's Day
+occ_naissance,occasion,2,occasion,Naissance,New baby
+occ_mariage,occasion,2,occasion,Mariage,Wedding
+occ_cremaillere,occasion,2,occasion,Pendaison de crémaillère,Housewarming
+occ_diplome,occasion,2,occasion,Diplôme ou réussite,Graduation or achievement
+occ_retraite,occasion,2,occasion,Départ à la retraite,Retirement
+occ_remerciement,occasion,2,occasion,Remerciement,Thank you
+occ_sans_occasion,occasion,2,occasion,Sans occasion particulière,Just because
+style,,1,style,Style de cadeau,Gift style
+sty_original,style,2,style,Original et inattendu,Original and unexpected
+sty_luxe,style,2,style,Luxe et prestige,Luxury
+sty_pratique,style,2,style,Pratique et utile,Practical
+sty_drole,style,2,style,Drôle et décalé,Funny and quirky
+sty_romantique,style,2,style,Romantique,Romantic
+sty_personnalise,style,2,style,Personnalisé,Personalised
+sty_fait_main,style,2,style,Fait main et artisanal,Handmade and artisan
+sty_ecolo,style,2,style,Écoresponsable,Eco-friendly
+sty_a_partager,style,2,style,À partager à plusieurs,To share
+sty_dernier_moment,style,2,style,Dernière minute,Last minute
+personnalite,,1,personnalite,Personnalité,Personality
+per_casanier,personnalite,2,personnalite,Casanier,Homebody
+per_aventurier,personnalite,2,personnalite,Aventurier,Adventurous
+per_sociable,personnalite,2,personnalite,Sociable,Sociable
+per_curieux,personnalite,2,personnalite,Curieux,Curious
+per_createur,personnalite,2,personnalite,Créatif,Creative
